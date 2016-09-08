@@ -16,9 +16,11 @@ https://dl.bintray.com/subclipse/snapshots/
 
 Subclipse is available in the Eclipse Marketplace and can be installed via the Marketplace Client.  It is also available at the following update site URL's.  These builds require Eclipse 3.2 or later, and the required SVN client version varies for each version as noted.
 
-* SVN 1.9.x - https://dl.bintray.com/subclipse/archive/1.12.x
-* SVN 1.8.x - https://dl.bintray.com/subclipse/archive/1.10.x
-* SVN 1.7.x - https://dl.bintray.com/subclipse/archive/1.8.x
+* SVN 1.9.x - `https://dl.bintray.com/subclipse/archive/1.12.x`
+* SVN 1.8.x - `https://dl.bintray.com/subclipse/archive/1.10.x`
+* SVN 1.7.x - `https://dl.bintray.com/subclipse/archive/1.8.x`
+
+NOTE: These are update site URL's to be entered inside the Eclipse installation dialog, not your web browser.
 
 ## JavaHL Installation
 
