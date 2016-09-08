@@ -1,0 +1,37 @@
+# Subclipse Wiki
+
+## Requirements - current master
+
+* Eclipse 4.2 (Juno) or later
+* Java 6 or later
+* Subversion 1.9 JavaHL client libraries
+
+## Snapshot Builds
+
+Latest Subclipse master branch is built and posted to a p2 repository which you can use to install the latest build.  This is available via the following update site URL:
+
+`
+https://dl.bintray.com/subclipse/snapshots/
+`
+
+## Installation
+
+Subclipse is available in the Eclipse Marketplace and can be installed via the Marketplace Client.  It is also available at the following update site URL's.  These builds require Eclipse 3.2 or later, and the required SVN client version varies for each version as noted.
+
+* SVN 1.9.x - https://dl.bintray.com/subclipse/archive/1.12.x
+* SVN 1.8.x - https://dl.bintray.com/subclipse/archive/1.10.x
+* SVN 1.7.x - https://dl.bintray.com/subclipse/archive/1.8.x
+
+## JavaHL Installation
+
+Subclipse is written against the Subversion Java interface which is called JavaHL.  There are two implementations of this interface available:
+
+### JavaHL
+
+This is the native implementation provided with Subversion itself.  JavaHL is a thin Java API layer that talks to the Subversion native libraries via JNI.  Subclipse provides the Java part of this, but you must have the native libraries installed, which means you also have to have the right version of those libraries installed for the version of Subclipse you are using.
+
+### SVNKit
+
+SVNKit is a pure-Java reverse-engineered version of Subversion.  It is available via the Subclipse update site which makes it easy to install and use.  SVNKit is NOT developed or maintained as part of this project.  More information is available at http://svnkit.com
+
+Subclipse is developed and tested primarily against the native JavaHL implementation so that is what we recommend using when possible.  The convenience of a pure Java implementation cannot be ignored though, so use whatever works best for you.
