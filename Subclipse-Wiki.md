@@ -1,5 +1,3 @@
-# Subclipse Wiki
-
 ## Requirements - current master
 
 * Eclipse 4.2 (Juno) or later
