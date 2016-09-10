@@ -23,6 +23,8 @@ The "latest" site will automatically move on to 4.2.1, 4.3.0, 5.0.0 etc. as thos
 
 There is also a p2 repository for each specific release.  These only contain Subclipse and do not pull in the optional plugins that the primary sites do.  These sites are mainly for internal use and third party packagers.
 
+If you have problems upgrading from one of the legacy 1.x.y versions, see the [FAQ](https://github.com/subclipse/subclipse/wiki/FAQ)
+
 ### Zipped Update Sites
 
 Zipped update sites are also available for download.  https://dl.bintray.com/subclipse/releases/subclipse/
