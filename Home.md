@@ -4,22 +4,33 @@
 * Java 6 or later
 * Subversion 1.9 JavaHL client libraries
 
+## Installation
+
+Subclipse is available in the Eclipse Marketplace and can be installed via the Marketplace Client.  It is also available at the following update site URL's.
+
+NOTE: These are update site URL's to be entered inside the Eclipse installation dialog, not your web browser.
+
+* Latest - `https://dl.bintray.com/subclipse/releases/subclipse/latest/`
+* 4.2.x - `https://dl.bintray.com/subclipse/releases/subclipse/4.2.x/`
+
+The "latest" site will automatically move on to 4.2.1, 4.3.0, 5.0.0 etc. as those releases are produced.  Where as the "4.2.x" site will only pick up new releases in the 4.2.x series such as 4.2.1, 4.2.2 etc.
+
+There is also a p2 repository for each specific release.  These only contain Subclipse and do not pull in the optional plugins that the primary sites do.  These sites are mainly for internal use and third party packagers.
+
+### Legacy Releases 
+
+These are the old releases from tigris.org.  They only require Eclipse 3.2 or later, and the required SVN client version varies for each version as noted.  These are no longer going to be updated.
+
+* SVN 1.9.x - `https://dl.bintray.com/subclipse/archive/1.12.x`
+* SVN 1.8.x - `https://dl.bintray.com/subclipse/archive/1.10.x`
+* SVN 1.7.x - `https://dl.bintray.com/subclipse/archive/1.8.x`
+
 ## Snapshot Builds
 
 Latest Subclipse master branch is built and posted to a p2 repository which you can use to install the latest build.  This is available via the following update site URL:
 
     https://dl.bintray.com/subclipse/snapshots/
 
-
-## Installation
-
-Subclipse is available in the Eclipse Marketplace and can be installed via the Marketplace Client.  It is also available at the following update site URL's.  These builds require Eclipse 3.2 or later, and the required SVN client version varies for each version as noted.
-
-* SVN 1.9.x - `https://dl.bintray.com/subclipse/archive/1.12.x`
-* SVN 1.8.x - `https://dl.bintray.com/subclipse/archive/1.10.x`
-* SVN 1.7.x - `https://dl.bintray.com/subclipse/archive/1.8.x`
-
-NOTE: These are update site URL's to be entered inside the Eclipse installation dialog, not your web browser.
 
 ## JavaHL Installation
 
