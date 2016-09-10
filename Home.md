@@ -51,7 +51,7 @@ Subclipse is written against the Subversion Java interface which is called JavaH
 
 This is the native implementation provided with Subversion itself.  JavaHL is a thin Java API layer that talks to the Subversion native libraries via JNI.  Subclipse provides the Java part of this, but you must have the native libraries installed, which means you also have to have the right version of those libraries installed for the version of Subclipse you are using.
 
-Subclipse is able to provide an Eclipse plugin for Windows that includes the needed native DLL's, so installation on Windows is easy. On Linux and Mac, due to differences in how library loading is handled, it is not possible to provide the libraries in a way that "just works".  The best option is to install the native packages for your distribution.  See:
+Subclipse is able to provide an Eclipse plugin for Windows that includes the needed native DLL's, so [installation on Windows](https://github.com/subclipse/subclipse/wiki/JavaHL-on-Windows) is easy. On Linux and Mac, due to differences in how library loading is handled, it is not possible to provide the libraries in a way that "just works".  The best option is to install the native packages for your distribution.  See:
 
 [JavaHL on Linux](https://github.com/subclipse/subclipse/wiki/JavaHL-on-Linux)  
 [JavaHL on OSX](https://github.com/subclipse/subclipse/wiki/JavaHL-on-OSX)  
