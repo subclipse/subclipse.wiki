@@ -1,3 +1,9 @@
+## Need Help?
+
+Report bugs or feature requests in the [Issue Tracker](https://github.com/subclipse/subclipse/issues)
+
+For Q&A we recommend [StackOverflow](http://stackoverflow.com/questions/tagged/subclipse)
+
 ## Requirements - current master
 
 * Eclipse 4.2 (Juno) or later
