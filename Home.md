@@ -1,8 +1,10 @@
-## Need Help?
+## Help/Contributing
 
-Report bugs or feature requests in the [Issue Tracker](https://github.com/subclipse/subclipse/issues)
-
-For Q&A we recommend [StackOverflow](http://stackoverflow.com/questions/tagged/subclipse)
+* If you need help, use [StackOverflow](http://stackoverflow.com/questions/tagged/subclipse).
+* If you found a bug, use [GitHub issues](https://github.com/subclipse/subclipse/issues).
+* If you have an idea, use [GitHub issues](https://github.com/subclipse/subclipse/issues).
+* If you’d like to ask a general question, use [GitHub issues](https://github.com/subclipse/subclipse/issues).
+* If you want to contribute, fork the project and submit a pull request.
 
 ## Requirements - current master
 
