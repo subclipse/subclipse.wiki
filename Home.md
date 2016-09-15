@@ -3,7 +3,7 @@
 * If you need help, use [StackOverflow](http://stackoverflow.com/questions/tagged/subclipse).
 * If you found a bug, use [GitHub issues](https://github.com/subclipse/subclipse/issues).
 * If you have an idea, use [GitHub issues](https://github.com/subclipse/subclipse/issues).
-* If you’d like to ask a general question, or follow release announcements there is a [Google Group](https://groups.google.com/forum/#!forum/subclipse).
+* There is also a [Google Group](https://groups.google.com/forum/#!forum/subclipse) for general discussions or to follow release announcements.
 * If you want to contribute, fork the project and submit a pull request.
 
 ## Requirements - current master
