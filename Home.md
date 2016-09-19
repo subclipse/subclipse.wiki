@@ -36,9 +36,9 @@ Zipped update sites are also available for download.  https://dl.bintray.com/sub
 
 These are the old releases from tigris.org.  They only require Eclipse 3.2 or later, and the required SVN client version varies for each version as noted.  These are no longer going to be updated.
 
-* SVN 1.9.x - `https://dl.bintray.com/subclipse/archive/1.12.x`
-* SVN 1.8.x - `https://dl.bintray.com/subclipse/archive/1.10.x`
-* SVN 1.7.x - `https://dl.bintray.com/subclipse/archive/1.8.x`
+* SVN 1.9.x - `https://dl.bintray.com/subclipse/archive/release/1.12.x/`
+* SVN 1.8.x - `https://dl.bintray.com/subclipse/archive/release/1.10.x/`
+* SVN 1.7.x - `https://dl.bintray.com/subclipse/archive/release/1.8.x/`
 
 ## Snapshot Builds
 
