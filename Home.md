@@ -5,6 +5,7 @@
 * If you have an idea, use [GitHub issues](https://github.com/subclipse/subclipse/issues).
 * There is also a [Google Group](https://groups.google.com/forum/#!forum/subclipse) for general discussions or to follow release announcements.
 * If you want to contribute, fork the project and submit a pull request.
+* [NewPage]
 
 ## Requirements - current master
 
