@@ -28,6 +28,20 @@ There is also a p2 repository for each specific release.  These only contain Sub
 
 If you have problems upgrading from one of the legacy 1.x.y versions, see the [FAQ](https://github.com/subclipse/subclipse/wiki/FAQ)
 
+### Available Features
+
+The following features are available on the update site.
+
+* **Subclipse** - this is the main feature and the only one that is absolutely required.  However, you will also need the JavaHL libraries installed.  If you are on Windows, there is another feature on the update site that will provide this. For all other operating systems refer to the relevant pages in this wiki for details.
+* **Subclipse JavaHL Windows Binaries** - as noted this provides the necessary native Windows DLL's for JavaHL and is required on Windows in order to use the JavaHL API for Subversion.
+* **SVNKit Client Adapter** - SVNKit is a pure Java reverse-engineered implementation of the Subversion API and is an alternative to using JavaHL.  If you install this adapter, then you must also install the SVNKit library which it uses.  This is available on the update site as:
+  * **SVNKit Library** - the main SVNKit library
+  * **JNA Library** - used by the SVNKit library to enable some native OS functions it can benefit from using
+* **Subversion Revision Graph** - this adds an ability to view the history of an item as a graphical revision graph.  This requires the Eclipse GEF and Draw2D plugins are installed.
+* **Subclipse Integration for Mylyn** - if you are using the Eclipse Mylyn plugin and its changeset and focused workspace functionality, this plugin provides an integration between that and Subclipse, so that Mylyn can automatically create SVN changesets.
+* **Subclipse Maven Integration** - if you are using the m2e Maven Eclipse plugin, this provides the Subclipse SCM handler for that plugin so that a Maven project can execute SVN checkout operations.
+
+
 ### Zipped Update Sites
 
 Zipped update sites are also available for download.  https://dl.bintray.com/subclipse/releases/subclipse/
