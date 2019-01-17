@@ -21,7 +21,6 @@ NOTE: These are update site URL's to be entered inside the Eclipse installation 
 
 * Latest - `https://dl.bintray.com/subclipse/releases/subclipse/latest/`
 * 4.3.x - `https://dl.bintray.com/subclipse/releases/subclipse/4.3.x/`
-* 4.2.x - `https://dl.bintray.com/subclipse/releases/subclipse/4.2.x/`
 
 The "latest" site will automatically move on to 4.2.1, 4.3.0, 5.0.0 etc. as those releases are produced.  Where as the "4.3.x" site will only pick up new releases in the 4.3.x series such as 4.3.1, 4.3.2 etc.
 
@@ -35,7 +34,7 @@ The following features are available on the update site.
 
 * **Subclipse** - this is the main feature and the only one that is absolutely required.  However, you will also need the JavaHL and/or SVNKit features installed as these provide the connection to a Subversion API library.
 * **Subversion 1.10 JavaHL** - (you may need to tell Eclipse to show all versions to see this). This feature includes the JavaHL library AND for Windows it also includes the native DLL libraries.
-* **Subversion 1.11 JavaHL** - This feature includes the JavaHL library AND for Windows it also includes the native DLL libraries.
+* **Subversion 1.11 JavaHL** - This feature includes the JavaHL library AND for Windows it also includes the native DLL libraries. You can only install one of these two versions.
 * **SVNKit Client Adapter** - SVNKit is a pure Java reverse-engineered implementation of the Subversion API and is an alternative to using JavaHL.  If you install this adapter, then you must also install the SVNKit library which it uses.  This is available on the update site as:
   * **SVNKit Library** - the main SVNKit library
   * **JNA Library** - used by the SVNKit library to enable some native OS functions it can benefit from using
@@ -50,6 +49,10 @@ Zipped update sites are also available for download.  https://dl.bintray.com/sub
 
 
 ### Legacy Releases 
+
+These are releases that have been superseded by the current version. These should only be used if you specifically need support for an older version of Subversion on the client.
+
+* SVN 1.9.x - `https://dl.bintray.com/subclipse/releases/subclipse/4.2.x/`
 
 These are the old releases from tigris.org.  They only require Eclipse 3.2 or later, and the required SVN client version varies for each version as noted.  These are no longer going to be updated.
 
