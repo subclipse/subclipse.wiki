@@ -11,7 +11,7 @@
 
 * Eclipse 4.2 (Juno) or later
 * Java 6 or later
-* Subversion 1.9 JavaHL client libraries
+* Subversion 1.10 or 1.11 JavaHL client libraries
 
 ## Installation
 
@@ -20,9 +20,10 @@ Subclipse is available in the Eclipse Marketplace and can be installed via the M
 NOTE: These are update site URL's to be entered inside the Eclipse installation dialog, not your web browser.
 
 * Latest - `https://dl.bintray.com/subclipse/releases/subclipse/latest/`
+* 4.3.x - `https://dl.bintray.com/subclipse/releases/subclipse/4.3.x/`
 * 4.2.x - `https://dl.bintray.com/subclipse/releases/subclipse/4.2.x/`
 
-The "latest" site will automatically move on to 4.2.1, 4.3.0, 5.0.0 etc. as those releases are produced.  Where as the "4.2.x" site will only pick up new releases in the 4.2.x series such as 4.2.1, 4.2.2 etc.
+The "latest" site will automatically move on to 4.2.1, 4.3.0, 5.0.0 etc. as those releases are produced.  Where as the "4.3.x" site will only pick up new releases in the 4.3.x series such as 4.3.1, 4.3.2 etc.
 
 There is also a p2 repository for each specific release.  These only contain Subclipse and do not pull in the optional plugins that the primary sites do.  These sites are mainly for internal use and third party packagers.
 
@@ -32,8 +33,9 @@ If you have problems upgrading from one of the legacy 1.x.y versions, see the [F
 
 The following features are available on the update site.
 
-* **Subclipse** - this is the main feature and the only one that is absolutely required.  However, you will also need the JavaHL libraries installed.  If you are on Windows, there is another feature on the update site that will provide this. For all other operating systems refer to the relevant pages in this wiki for details.
-* **Subclipse JavaHL Windows Binaries** - as noted this provides the necessary native Windows DLL's for JavaHL and is required on Windows in order to use the JavaHL API for Subversion.
+* **Subclipse** - this is the main feature and the only one that is absolutely required.  However, you will also need the JavaHL and/or SVNKit features installed as these provide the connection to a Subversion API library.
+* **Subversion 1.10 JavaHL** - (you may need to tell Eclipse to show all versions to see this). This feature includes the JavaHL library AND for Windows it also includes the native DLL libraries.
+* **Subversion 1.11 JavaHL** - This feature includes the JavaHL library AND for Windows it also includes the native DLL libraries.
 * **SVNKit Client Adapter** - SVNKit is a pure Java reverse-engineered implementation of the Subversion API and is an alternative to using JavaHL.  If you install this adapter, then you must also install the SVNKit library which it uses.  This is available on the update site as:
   * **SVNKit Library** - the main SVNKit library
   * **JNA Library** - used by the SVNKit library to enable some native OS functions it can benefit from using
