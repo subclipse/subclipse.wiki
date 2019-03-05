@@ -2,7 +2,7 @@ Apple used to provide the SVN command line client with XCode (it still might) bu
 
 I use and recommend [Homebrew](http://brew.sh). If you are doing software development on OSX, having this installed will make it easy for you to get a lot of tools you will eventually need. Once you have Homebrew installed, installing JavaHL is pretty simple:
 
-    brew install subversion --with-java
+    brew install subversion
 
 
 After the installation, you need to run these commands which put a link to the JavaHL library into the folder that the JVM looks for JNI libraries.  This causes it to automatically be seen by the JVM when you run Eclipse.
