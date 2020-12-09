@@ -10,8 +10,8 @@
 ## Requirements - current master
 
 * Eclipse 4.2 (Juno) or later
-* Java 6 or later
-* Subversion 1.10 or 1.11 JavaHL client libraries
+* Java 8 or later
+* Subversion 1.10 - 1.14 JavaHL client libraries
 
 ## Installation
 
@@ -35,6 +35,7 @@ The following features are available on the update site.
 * **Subclipse** - this is the main feature and the only one that is absolutely required.  However, you will also need the JavaHL and/or SVNKit features installed as these provide the connection to a Subversion API library.
 * **Subversion 1.10 JavaHL** - (you may need to tell Eclipse to show all versions to see this). This feature includes the JavaHL library AND for Windows it also includes the native DLL libraries.
 * **Subversion 1.11 JavaHL** - This feature includes the JavaHL library AND for Windows it also includes the native DLL libraries. You can only install one of these two versions.
+* **Subversion 1.14 JavaHL** - This feature includes the JavaHL library AND for Windows it also includes the native DLL libraries. You can only install one of these two versions.
 * **SVNKit Client Adapter** - SVNKit is a pure Java reverse-engineered implementation of the Subversion API and is an alternative to using JavaHL.  If you install this adapter, then you must also install the SVNKit library which it uses.  This is available on the update site as:
   * **SVNKit Library** - the main SVNKit library
   * **JNA Library** - used by the SVNKit library to enable some native OS functions it can benefit from using
