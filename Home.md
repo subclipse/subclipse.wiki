@@ -46,7 +46,8 @@ The following features are available on the update site.
 
 ### Zipped Update Sites
 
-Zipped update sites are also available for download.  https://dl.bintray.com/subclipse/releases/subclipse/
+As of the 4.3.2 release, zipped update sites are available for download from the [Github Release](https://github.com/subclipse/subclipse/releases) detail page.
+For earlier releases, zipped update sites are available for download at https://dl.bintray.com/subclipse/releases/subclipse/
 
 
 ### Legacy Releases 
