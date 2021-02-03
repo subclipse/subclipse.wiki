@@ -19,8 +19,8 @@ Subclipse is available in the Eclipse Marketplace and can be installed via the M
 
 NOTE: These are update site URL's to be entered inside the Eclipse installation dialog, not your web browser.
 
-* Latest - `https://dl.bintray.com/subclipse/releases/subclipse/latest/`
-* 4.3.x - `https://dl.bintray.com/subclipse/releases/subclipse/4.3.x/`
+* Latest - `https://subclipse.github.io/updates/`
+* 4.3.x - `https://subclipse.github.io/updates/subclipse/4.3.x/`
 
 The "latest" site will automatically move on to 4.2.1, 4.3.0, 5.0.0 etc. as those releases are produced.  Where as the "4.3.x" site will only pick up new releases in the 4.3.x series such as 4.3.1, 4.3.2 etc.
 
@@ -47,26 +47,26 @@ The following features are available on the update site.
 ### Zipped Update Sites
 
 As of the 4.3.2 release, zipped update sites are available for download from the [Github Release](https://github.com/subclipse/subclipse/releases) detail page.
-For earlier releases, zipped update sites are available for download at https://dl.bintray.com/subclipse/releases/subclipse/
+For earlier releases, zipped update sites are available for download at https://github.com/subclipse/updates/tree/main/subclipse
 
 
 ### Legacy Releases 
 
 These are releases that have been superseded by the current version. These should only be used if you specifically need support for an older version of Subversion on the client.
 
-* SVN 1.9.x - `https://dl.bintray.com/subclipse/releases/subclipse/4.2.x/`
+* SVN 1.9.x - `https://subclipse.github.io/updates/subclipse/4.2.x/`
 
 These are the old releases from tigris.org.  They only require Eclipse 3.2 or later, and the required SVN client version varies for each version as noted.  These are no longer going to be updated.
 
-* SVN 1.9.x - `https://dl.bintray.com/subclipse/archive/release/1.12.x/`
-* SVN 1.8.x - `https://dl.bintray.com/subclipse/archive/release/1.10.x/`
-* SVN 1.7.x - `https://dl.bintray.com/subclipse/archive/release/1.8.x/`
+* SVN 1.9.x - `https://subclipse.github.io/updates/subclipse/1.12.x/`
+* SVN 1.8.x - `https://subclipse.github.io/updates/subclipse/1.10.x/`
+* SVN 1.7.x - `https://subclipse.github.io/updates/subclipse/1.8.x/`
 
 ## Snapshot Builds
 
 Latest Subclipse master branch is built and posted to a p2 repository which you can use to install the latest build.  This is available via the following update site URL:
 
-    https://dl.bintray.com/subclipse/snapshots/
+    https://subclipse.github.io/snapshots/
 
 
 ## JavaHL Installation
