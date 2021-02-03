@@ -27,7 +27,7 @@ Subclipse uses Maven/Tycho for builds.  Doing a full build using Maven can be do
 This will result in a p2 repository at `releng/update-site/target/repository`
 
 Every commit to master initiates a CI process as Travis-CI which posts the new p2 repository to Bintray.  Installation of
-these snapshot builds can be done via this update site URL:  https://dl.bintray.com/subclipse/snapshots/
+these snapshot builds can be done via this update site URL:  https://subclipse.github.io/snapshots/
 
 You can skip the CI build by including [skip ci] in your commit message.  Useful when updating this README or other files
 that do not need to trigger a new build.
